@@ -1,0 +1,5 @@
+.env
+*.state.json
+state.json
+output/
+node_modules/

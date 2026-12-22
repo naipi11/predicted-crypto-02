@@ -1,0 +1,1 @@
+{"description":"Live paper-trading bot for make.fun predicted-crypto-race-02","name":"predicted-crypto-02","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","selftest":"node selftest.mjs"},"type":"module","version":"1.0.0"}
